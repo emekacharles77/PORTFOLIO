@@ -1,0 +1,212 @@
+#skills{
+    /* border: 1px solid white; */
+    overflow: hidden;
+    width: 100vw;
+     max-width: 65rem; 
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    margin: 0 auto;
+}
+
+.skillTitle{
+    font-size: 3rem;
+    font-weight: 600;
+    padding-top: 3rem;
+    margin-bottom: 1.5rem;
+}
+
+.desc{
+    font-weight: 400;
+    font-size: 1rem;
+    max-width: 50rem;
+    padding: 0 2rem;
+}
+
+.skillbars{
+    /* border: 1px solid white; */
+    margin: 1.5rem;
+    width: 100vw;
+    max-width: 80%;
+    text-align: left;
+}
+
+.skillbarSection {
+    margin:1rem ;
+    /* border: 1px solid white; */
+}
+
+.mySkills {
+    /* border: 1px solid white; */
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.mySkill{
+    /* border: 1px solid white; */
+    display: flex;
+    align-items: center;
+    gap: 4rem;
+    transition: 0.3s;
+}
+
+.skillName {
+    width: 7rem;
+    /* border: 1px solid white; */
+}
+
+.line {
+    /* border: 1px solid white; */
+    width: 100%;
+}
+
+.mySkill:hover {
+   transform: scale(1.05);
+   transition: 0.3s;
+   cursor: pointer;
+}
+
+.mySkill p {
+    /* border: 1px solid white; */
+    font-size: 15px;
+    min-width: 100px;
+    font-weight: 400;
+}
+
+@media screen and (max-width: 430px) {
+    .mySkill p {
+        font-size: 10px;
+        font-weight: 300;
+    }
+
+    .skillName {
+    width: 4rem;
+}
+
+.mySkill {
+    gap: 1.5rem;
+}
+
+.mySkill hr {
+    height: 1px;
+}
+
+}
+
+
+.mySkill hr {
+    outline: none;
+    border: none;
+    width: 50%;
+    height: 6px;
+    border-radius: 50px;
+    background: linear-gradient(264deg, rgb(42, 42, 178), rgb(233, 97, 97));
+}
+
+.mySkillAchievements {
+    /* border: 1px solid white; */
+    display: flex;
+    justify-content: space-around;
+    width: 100%;
+}
+
+.mySkillAchiement {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    height: fit-content;
+    gap: 10px;
+    transition: 0.5s;
+    /* border: 1px solid white; */
+}
+ 
+
+.mySkillAchiement:hover {
+    transform: scale(1.12);
+    transition: 0.5s;
+    cursor: pointer;
+}
+
+.mySkillAchiement h1 {
+    font-size: 40px;
+    font-weight: 600;
+    background: linear-gradient(264deg, rgb(42, 42, 178), rgb(233, 97, 97));
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.mySkillAchiement p {
+    font-size: 22px;
+    font-weight: 500;
+}
+
+@media screen and (max-width: 765px) {
+    .mySkillAchiement h1 {
+      font-size: 20px;
+    }
+
+    .mySkillAchiement p {
+        font-size: 15px;
+    }
+}
+
+@media screen and (max-width: 530px) {
+    .mySkillAchiement h1 {
+      font-size: 10px;
+    }
+
+    .mySkillAchiement p {
+        font-size: 8px;
+    }
+}
+
+.skillbar{
+    display: flex;
+    /* align-items: center; */
+    margin: 1rem;
+    padding: 1.5rem 2rem;
+    border-radius: 0.5rem;
+    background-color: rgb(50, 50, 50);
+}
+
+.skillbarImg{
+    object-fit: cover;
+    height: 3rem;
+    width: 3rem;
+    margin-right: 2rem;
+}
+.skillbarText p{
+    font-size: 0.9rem;
+    font-weight: 200;
+}
+
+
+@media screen and (max-width:426px){
+    .skillbarText h1{
+        font-size: large;
+    }
+
+    .skillTitle {
+        font-size: 2rem;
+    }
+
+    .skillbarText{
+        /* border: 1px solid white; */
+        font-size: 15px;
+    }
+
+    .skillbarImg{
+        height: 2rem;
+        width: 2rem;
+        margin-right: 1rem;
+    }
+    .skillbar{
+        margin: 0.5rem;
+        padding: 0.75rem 1rem;
+
+    }
+}
